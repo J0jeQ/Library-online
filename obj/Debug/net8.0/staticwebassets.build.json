@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "MC6MP+77Cd4DSsIibc/ALTsn7g5YXSxFOKndataX+80=",
+  "Source": "LibraryOnline",
+  "BasePath": "_content/LibraryOnline",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LibraryOnline/wwwroot",
+      "Source": "LibraryOnline",
+      "ContentRoot": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/",
+      "BasePath": "_content/LibraryOnline",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/index.html",
+      "SourceId": "LibraryOnline",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/",
+      "BasePath": "_content/LibraryOnline",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/main.js",
+      "SourceId": "LibraryOnline",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/",
+      "BasePath": "_content/LibraryOnline",
+      "RelativePath": "main.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/main.js"
+    }
+  ]
+}

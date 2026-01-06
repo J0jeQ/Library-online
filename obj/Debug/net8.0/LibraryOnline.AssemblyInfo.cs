@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibraryOnline")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+986b622ff3bf1b5f0986058911ab914ec2b043f3")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibraryOnline")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibraryOnline")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

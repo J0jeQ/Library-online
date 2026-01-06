@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/Users/marcin-mac/RiderProjects/LibraryOnline/wwwroot/main.js",
+      "PackagePath": "staticwebassets/main.js"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.LibraryOnline.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.LibraryOnline.props",
+      "PackagePath": "build\\LibraryOnline.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.LibraryOnline.props",
+      "PackagePath": "buildMultiTargeting\\LibraryOnline.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.LibraryOnline.props",
+      "PackagePath": "buildTransitive\\LibraryOnline.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
